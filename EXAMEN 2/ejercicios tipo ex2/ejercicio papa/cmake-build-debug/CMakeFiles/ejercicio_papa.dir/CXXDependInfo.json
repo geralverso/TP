@@ -1,0 +1,32 @@
+{
+	"bmi-installation" : null,
+	"compiler-frontend-variant" : "GNU",
+	"compiler-id" : "GNU",
+	"compiler-simulate-id" : "",
+	"config" : "Debug",
+	"cxx-modules" : {},
+	"database-info" : null,
+	"dir-cur-bld" : "C:/Users/PC/Desktop/TP/CLION/SEMANA 15/ejercicios/ejercicio papa/cmake-build-debug",
+	"dir-cur-src" : "C:/Users/PC/Desktop/TP/CLION/SEMANA 15/ejercicios/ejercicio papa",
+	"dir-top-bld" : "C:/Users/PC/Desktop/TP/CLION/SEMANA 15/ejercicios/ejercicio papa/cmake-build-debug",
+	"dir-top-src" : "C:/Users/PC/Desktop/TP/CLION/SEMANA 15/ejercicios/ejercicio papa",
+	"exports" : [],
+	"forward-modules-from-target-dirs" : [],
+	"include-dirs" : [],
+	"language" : "CXX",
+	"linked-target-dirs" : [],
+	"module-dir" : "C:/Users/PC/Desktop/TP/CLION/SEMANA 15/ejercicios/ejercicio papa/cmake-build-debug/CMakeFiles/ejercicio_papa.dir",
+	"sources" : 
+	{
+		"CMakeFiles/ejercicio_papa.dir/Bibliotecas/FuncionesAuxiliares.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/PC/Desktop/TP/CLION/SEMANA 15/ejercicios/ejercicio papa/Bibliotecas/FuncionesAuxiliares.cpp"
+		},
+		"CMakeFiles/ejercicio_papa.dir/main.cpp.obj" : 
+		{
+			"language" : "CXX",
+			"source" : "C:/Users/PC/Desktop/TP/CLION/SEMANA 15/ejercicios/ejercicio papa/main.cpp"
+		}
+	}
+}
