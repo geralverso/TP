@@ -1,0 +1,323 @@
+==================================================================================================================================
+                                                  REPORTE DE CARRERAS REALIZADAS
+==================================================================================================================================
+CARRERA:   101 - MARATON DE LOS ANDES HUANCAYO                     Fecha: 15/11/2021     Distancias: 10K 21K 42K 
+----------------------------------------------------------------------------------------------------------------------------------
+CORREDORES
+    Codigo              Nombre                 Pais                      Edad  Distancia  Duracion    Puesto       Telefono
+----------------------------------------------------------------------------------------------------------------------------------
+  1) 87236   RODRIGUEZ SANCHEZ CARLOS      PERU                           44     42K      03:35:19          +51876036690
+  2) 40021   RODRIGUEZ RODRIGUEZ MARIA     PERU                           70     10K      01:03:57          +51927065379
+  3) 38746   GOMEZ PEREZ DANIEL            ESPANA                         31     21K      02:08:55          +34004797480
+  4) 38657   RODRIGUEZ HUAMAN MARIA        PERU                           20     21K      01:44:06          +51053315869
+  5) 93810   GONZALEZ MARTINEZ DIANA       COLOMBIA                       45     42K      05:04:18          +570482814893
+  6) 51245   MAMANI QUISPE ROSA            PERU                           41     10K      00:46:48          +51051531952
+  7) 46048   RODRIGUEZ BROWN DAVID         ESTADOS UNIDOS                 42     10K      01:06:12          +15787133150
+  8) 61856   CASTILLO RODRIGUEZ WILDER     PERU                           36     42K      03:39:34          +51154479627
+  9) 65302   CASTILLO CASTILLO CARLOS      PERU                           22     10K      00:58:29          +51842513542
+ 10) 44973   GARCIA SANCHEZ ELENA          PERU                           38     42K      04:07:44          +51534283644
+ 11) 22676   RAMIREZ TORRES DIANA          COLOMBIA                       24     21K      02:27:00          +573524082400
+ 12) 98696   HUAMAN QUISPE MARIA           PERU                           42     21K      01:45:05          +51474687234
+ 13) 42325   SANCHEZ RODRIGUEZ ANA         PERU                           68     21K      03:11:47          +51589578291
+ 14) 38893   ROMERO ALVAREZ LUCAS          ARGENTINA                      66     10K      01:37:44          +548687277434
+ 15) 24371   TORRES SANCHEZ ALEJANDRO      COLOMBIA                       50     10K      00:00:00          +579623091307
+ 16) 36062   HUAMAN RODRIGUEZ ELENA        PERU                           54     21K      02:20:04          +51804436995
+ 17) 94259   QUISPE RAMIREZ ELENA          PERU                           45     42K      04:10:28          +51016582029
+ 18) 80644   ROJAS CASTILLO MARIA          PERU                           67     42K      04:23:34          +51801824225
+ 19) 75435   RAMIREZ HUAMAN ROSA           PERU                           65     21K      02:22:44          +51527758416
+ 20) 84341   FERNANDEZ ALVAREZ LAUTARO     ARGENTINA                      28     21K      02:36:19          +541851888880
+ 21) 92397   RODRIGUEZ HUAMAN ANA          PERU                           56     10K      01:06:35          +51214658404
+ 22) 46421   GARCIA CASTILLO ROSA          PERU                           42     10K      00:49:28          +51193149190
+ 23) 62581   ROJAS RODRIGUEZ ROSA          PERU                           23     10K      01:13:11          +51750606853
+ 24) 60019   GOMEZ GONZALEZ LUCAS          ARGENTINA                      68     21K      02:29:51          +543296685161
+ 25) 44671   JOHNSON BROWN WILLIAM         ESTADOS UNIDOS                 34     10K      01:05:31          +12328120679
+ 26) 70589   RODRIGUEZ FLORES WILDER       PERU                           58     21K      03:03:28          +51835523124
+ 27) 21395   RODRIGUEZ FLORES ELENA        PERU                           21     10K      00:55:37          +51361939909
+ 28) 17331   PEREZ FERNANDEZ DANIEL        ESPANA                         26     10K      00:49:22          +34418880592
+ 29) 18326   FERNANDEZ ROMERO DIEGO        ARGENTINA                      29     10K      00:45:11          +542067240049
+ 30) 19116   JOHNSON GARCIA MICHAEL        ESTADOS UNIDOS                 62     21K      02:23:20          +10504556238
+ 31) 70217   RODRIGUEZ GARCIA MARIA        PERU                           22     42K      03:54:18          +51499471746
+==================================================================================================================================
+CARRERA:   102 - MEDIA MARATON DE LIMA                             Fecha: 25/08/2022     Distancias: 10K 21K 
+----------------------------------------------------------------------------------------------------------------------------------
+CORREDORES
+    Codigo              Nombre                 Pais                      Edad  Distancia  Duracion    Puesto       Telefono
+----------------------------------------------------------------------------------------------------------------------------------
+  1) 38657   RODRIGUEZ HUAMAN MARIA        PERU                           20     21K      01:50:01          +51053315869
+  2) 46048   RODRIGUEZ BROWN DAVID         ESTADOS UNIDOS                 42     21K      02:37:19          +15787133150
+  3) 30926   HUAMAN RODRIGUEZ JOSE         PERU                           29     21K      01:51:43          +51653755646
+  4) 31319   QUISPE RODRIGUEZ JUAN         PERU                           40     21K      02:32:29          +51502402681
+  5) 70217   RODRIGUEZ GARCIA MARIA        PERU                           22     21K      02:24:00          +51499471746
+  6) 59823   ROMERO DIAZ MARTINA           ARGENTINA                      32     10K      00:49:09          +547461200471
+  7) 39256   FERNANDEZ ROMERO VALENTINA    ARGENTINA                      64     10K      01:34:20          +547376311656
+  8) 39871   HUAMAN MAMANI CARLOS          PERU                           33     21K      02:11:24          +51594406409
+  9) 82357   GONZALEZ FERNANDEZ MATEO      ARGENTINA                      53     10K      00:53:40          +547710932480
+ 10) 86484   QUISPE RODRIGUEZ JOSE         PERU                           44     10K      00:54:21          +51359255562
+ 11) 40495   GOMEZ GARCIA ALEJANDRO        COLOMBIA                       74     21K      02:59:23          +572563421607
+ 12) 21395   RODRIGUEZ FLORES ELENA        PERU                           21     10K      01:13:56          +51361939909
+ 13) 75435   RAMIREZ HUAMAN ROSA           PERU                           65     21K      03:23:24          +51527758416
+ 14) 30969   GARCIA GARCIA ANA             PERU                           61     10K      01:12:24          +51575844198
+ 15) 55082   FLORES HUAMAN JOSE            PERU                           22     21K      00:00:00          +51022941318
+ 16) 59797   MAMANI GARCIA LUIS            PERU                           34     21K      01:38:29          +51351823374
+ 17) 37869   ROJAS RAMIREZ MARIA           PERU                           70     21K      03:19:49          +51722170430
+ 18) 35203   DIAZ ROMERO LAUTARO           ARGENTINA                      37     21K      02:14:24          +547809134316
+ 19) 99166   RODRIGUEZ PEREZ HUGO          ESPANA                         36     10K      00:55:47          +34265676618
+ 20) 99192   HUAMAN RAMIREZ MARIA          PERU                           36     10K      01:08:04          +51157473384
+ 21) 38746   GOMEZ PEREZ DANIEL            ESPANA                         31     10K      01:01:38          +34004797480
+ 22) 79352   RODRIGUEZ MAMANI MARIA        PERU                           46     21K      00:00:00          +51568783391
+ 23) 88907   ROJAS RAMIREZ JUAN            PERU                           25     21K      01:56:47          +51940196556
+ 24) 93886   GARCIA FLORES CARLOS          PERU                           57     10K      00:00:00          +51679807935
+ 25) 59615   RAMIREZ RAMIREZ CARLOS        PERU                           72     10K      01:22:40          +51674680715
+ 26) 80010   HUAMAN RODRIGUEZ MARIA        PERU                           42     21K      02:22:56          +51388516060
+ 27) 93227   LOPEZ PEREZ LAUTARO           ARGENTINA                      49     10K      00:59:47          +546438156149
+ 28) 60432   DIAZ LOPEZ CAMILA             ARGENTINA                      59     10K      01:19:35          +547287431527
+ 29) 71348   RAMIREZ SANCHEZ JUAN          PERU                           60     21K      02:28:59          +51426841459
+ 30) 14207   MAMANI SANCHEZ WILDER         PERU                           33     21K      00:00:00          +51735977468
+ 31) 23434   S ANCHEZ FLORES JOSE          PERU                           69     21K      02:17:41          +51080132677
+ 32) 80284   GOMEZ GOMEZ SOFIA             ESPANA                         46     10K      01:07:37          +34065940139
+ 33) 99593   HUAMAN QUISPE LUIS            PERU                           56     21K      02:25:02          +51198327315
+ 34) 44718   RODRIGUEZ LOPEZ MATEO         ESPANA                         63     21K      02:44:15          +34947312172
+ 35) 32431   GARCIA QUISPE ANA             PERU                           43     21K      02:37:21          +51034324451
+ 36) 65333   LOPEZ GONZALEZ LUCAS          ESPANA                         56     21K      02:54:04          +34330833016
+ 37) 56566   DAVIS DAVIS ROBERT            ESTADOS UNIDOS                 48     10K      00:59:10          +11159212499
+ 38) 57400   BROWN WILSON PATRICIA         ESTADOS UNIDOS                 32     21K      01:36:48          +15766270289
+ 39) 95909   RODRIGUEZ GONZALEZ DIANA      COLOMBIA                       50     21K      02:48:31          +578740345054
+ 40) 42953   ROJAS RAMIREZ CARLOS          PERU                           54     21K      02:21:31          +51883982258
+ 41) 37460   RAMIREZ HUAMAN ELENA          PERU                           51     21K      01:43:43          +51896118367
+ 42) 94259   QUISPE RAMIREZ ELENA          PERU                           45     21K      01:58:04          +51016582029
+==================================================================================================================================
+CARRERA:   103 - CARRERA NOCTURNA MOVISTAR LIMA                    Fecha: 10/03/2023     Distancias: 5K 10K 
+----------------------------------------------------------------------------------------------------------------------------------
+CORREDORES
+    Codigo              Nombre                 Pais                      Edad  Distancia  Duracion    Puesto       Telefono
+----------------------------------------------------------------------------------------------------------------------------------
+  1) 39256   FERNANDEZ ROMERO VALENTINA    ARGENTINA                      64     5K       00:33:41          +547376311656
+  2) 16175   QUISPE RAMIREZ JORGE          PERU                           61     5K       00:37:24          +51940974993
+  3) 87236   RODRIGUEZ SANCHEZ CARLOS      PERU                           44     10K      01:10:58          +51876036690
+  4) 54118   LOPEZ SANCHEZ REBECA          MEXICO                         57     5K       00:00:00          +525075273545
+  5) 76784   FLORES HUAMAN WILDER          PERU                           46     5K       00:27:29          +51991216558
+  6) 22280   RODRIGUEZ GARCIA MARIA        PERU                           65     5K       00:45:17          +51680112805
+  7) 36062   HUAMAN RODRIGUEZ ELENA        PERU                           54     10K      01:19:44          +51804436995
+  8) 70217   RODRIGUEZ GARCIA MARIA        PERU                           22     10K      01:04:00          +51499471746
+  9) 84341   FERNANDEZ ALVAREZ LAUTARO     ARGENTINA                      28     5K       00:33:09          +541851888880
+ 10) 74686   GONZALEZ FERNANDEZ ALBA       ESPANA                         50     10K      01:07:08          +34000257872
+ 11) 14207   MAMANI SANCHEZ WILDER         PERU                           33     10K      01:05:12          +51735977468
+ 12) 46421   GARCIA CASTILLO ROSA          PERU                           42     5K       00:31:26          +51193149190
+ 13) 91070   TORRES TORRES DANIELLA        COLOMBIA                       73     10K      01:40:26          +578755886753
+ 14) 95181   MAMANI SANCHEZ WILDER         PERU                           47     10K      00:00:00          +51148951343
+ 15) 59735   CASTILLO RODRIGUEZ CARLOS     PERU                           28     5K       00:32:33          +51799799552
+ 16) 57400   BROWN WILSON PATRICIA         ESTADOS UNIDOS                 32     5K       00:25:46          +15766270289
+ 17) 26361   QUISPE GARCIA ELENA           PERU                           20     5K       00:24:32          +51874296717
+ 18) 38221   ROJAS GARCIA ELENA            PERU                           69     5K       00:47:09          +51776945314
+ 19) 23434   S ANCHEZ FLORES JOSE          PERU                           69     10K      01:05:15          +51080132677
+ 20) 92240   RAMIREZ RODRIGUEZ JOSE        PERU                           52     5K       00:25:50          +51549733484
+ 21) 38893   ROMERO ALVAREZ LUCAS          ARGENTINA                      66     5K       00:33:11          +548687277434
+ 22) 15695   QUISPE SANCHEZ LUIS           PERU                           63     10K      01:16:44          +51713493618
+ 23) 70589   RODRIGUEZ FLORES WILDER       PERU                           58     10K      01:16:26          +51835523124
+ 24) 13478   ROMERO RODRIGUEZ LAUTARO      ARGENTINA                      75     10K      01:28:38          +544060883561
+ 25) 59823   ROMERO DIAZ MARTINA           ARGENTINA                      32     10K      00:51:11          +547461200471
+ 26) 98696   HUAMAN QUISPE MARIA           PERU                           42     10K      00:51:04          +51474687234
+ 27) 28131   SEPULVEDA DIAZ JOAQUIN        CHILE                          64     10K      01:30:41          +56650609835
+ 28) 71348   RAMIREZ SANCHEZ JUAN          PERU                           60     10K      01:18:28          +51426841459
+ 29) 17331   PEREZ FERNANDEZ DANIEL        ESPANA                         26     5K       00:35:25          +34418880592
+ 30) 59615   RAMIREZ RAMIREZ CARLOS        PERU                           72     10K      01:19:36          +51674680715
+ 31) 80644   ROJAS CASTILLO MARIA          PERU                           67     10K      01:13:53          +51801824225
+ 32) 20458   MAMANI QUISPE ELENA           PERU                           40     5K       00:36:32          +51145623285
+ 33) 23238   HUAMAN QUISPE LUIS            PERU                           52     10K      01:18:43          +51549651370
+ 34) 93886   GARCIA FLORES CARLOS          PERU                           57     10K      01:27:22          +51679807935
+ 35) 44993   ROJAS SEPULVEDA VICENTE       CHILE                          64     10K      01:03:43          +56280988516
+ 36) 52504   RAMIREZ RODRIGUEZ WILDER      PERU                           22     10K      01:14:22          +51685054235
+ 37) 82357   GONZALEZ FERNANDEZ MATEO      ARGENTINA                      53     5K       00:39:53          +547710932480
+ 38) 60432   DIAZ LOPEZ CAMILA             ARGENTINA                      59     5K       00:39:16          +547287431527
+ 39) 80284   GOMEZ GOMEZ SOFIA             ESPANA                         46     5K       00:34:25          +34065940139
+ 40) 51245   MAMANI QUISPE ROSA            PERU                           41     5K       00:34:55          +51051531952
+ 41) 32431   GARCIA QUISPE ANA             PERU                           43     10K      00:47:28          +51034324451
+ 42) 60019   GOMEZ GONZALEZ LUCAS          ARGENTINA                      68     5K       00:32:10          +543296685161
+ 43) 38785   DIAZ DIAZ MATEO               ARGENTINA                      42     10K      01:05:32          +545905151864
+ 44) 40512   GARCIA RODRIGUEZ LUIS         PERU                           70     5K       00:00:00          +51451712368
+==================================================================================================================================
+CARRERA:   104 - ULTRA TRAIL CORDILLERA BLANCA HUARAZ              Fecha: 02/07/2024     Distancias: 10K 21K 42K 
+----------------------------------------------------------------------------------------------------------------------------------
+CORREDORES
+    Codigo              Nombre                 Pais                      Edad  Distancia  Duracion    Puesto       Telefono
+----------------------------------------------------------------------------------------------------------------------------------
+  1) 70217   RODRIGUEZ GARCIA MARIA        PERU                           22     21K      01:35:17          +51499471746
+  2) 93886   GARCIA FLORES CARLOS          PERU                           57     21K      02:52:54          +51679807935
+  3) 84341   FERNANDEZ ALVAREZ LAUTARO     ARGENTINA                      28     10K      01:13:53          +541851888880
+  4) 47930   HERNANDEZ CRUZ DANIEL         MEXICO                         71     21K      02:20:21          +523953394210
+  5) 70589   RODRIGUEZ FLORES WILDER       PERU                           58     21K      02:27:11          +51835523124
+  6) 93810   GONZALEZ MARTINEZ DIANA       COLOMBIA                       45     42K      04:00:52          +570482814893
+  7) 87397   CASTILLO CASTILLO WILDER      PERU                           38     10K      00:54:39          +51534624751
+  8) 23238   HUAMAN QUISPE LUIS            PERU                           52     21K      01:49:07          +51549651370
+  9) 46421   GARCIA CASTILLO ROSA          PERU                           42     10K      01:11:39          +51193149190
+ 10) 44438   FERNANDEZ MARTINEZ MARTINA    ESPANA                         75     10K      01:28:02          +34143842498
+ 11) 95181   MAMANI SANCHEZ WILDER         PERU                           47     10K      01:03:11          +51148951343
+ 12) 80010   HUAMAN RODRIGUEZ MARIA        PERU                           42     21K      02:33:09          +51388516060
+ 13) 28131   SEPULVEDA DIAZ JOAQUIN        CHILE                          64     42K      05:51:52          +56650609835
+ 14) 22280   RODRIGUEZ GARCIA MARIA        PERU                           65     42K      04:19:23          +51680112805
+ 15) 87236   RODRIGUEZ SANCHEZ CARLOS      PERU                           44     42K      03:19:51          +51876036690
+ 16) 32431   GARCIA QUISPE ANA             PERU                           43     21K      01:38:18          +51034324451
+ 17) 59735   CASTILLO RODRIGUEZ CARLOS     PERU                           28     21K      02:14:51          +51799799552
+ 18) 19116   JOHNSON GARCIA MICHAEL        ESTADOS UNIDOS                 62     21K      02:49:33          +10504556238
+ 19) 88172   MAMANI FLORES MARIA           PERU                           18     42K      03:57:37          +51677345401
+ 20) 83579   HUAMAN MAMANI WILDER          PERU                           44     21K      02:18:30          +51912517785
+ 21) 44671   JOHNSON BROWN WILLIAM         ESTADOS UNIDOS                 34     21K      02:10:12          +12328120679
+ 22) 22676   RAMIREZ TORRES DIANA          COLOMBIA                       24     42K      04:42:20          +573524082400
+ 23) 65333   LOPEZ GONZALEZ LUCAS          ESPANA                         56     21K      02:19:09          +34330833016
+ 24) 99733   CASTILLO RODRIGUEZ JORGE      PERU                           23     10K      00:59:53          +51254629148
+ 25) 37653   CASTILLO MAMANI CARLOS        PERU                           25     42K      00:00:00          +51808932460
+ 26) 60019   GOMEZ GONZALEZ LUCAS          ARGENTINA                      68     42K      06:46:09          +543296685161
+ 27) 91070   TORRES TORRES DANIELLA        COLOMBIA                       73     10K      01:20:22          +578755886753
+ 28) 28289   QUISPE FLORES JUAN            PERU                           42     10K      00:46:22          +51133387262
+ 29) 44973   GARCIA SANCHEZ ELENA          PERU                           38     42K      03:58:21          +51534283644
+ 30) 46048   RODRIGUEZ BROWN DAVID         ESTADOS UNIDOS                 42     42K      04:35:03          +15787133150
+ 31) 28726   FLORES CASTILLO MARIA         PERU                           51     10K      00:54:07          +51543102786
+ 32) 20458   MAMANI QUISPE ELENA           PERU                           40     10K      00:00:00          +51145623285
+ 33) 54597   RODRIGUEZ MAMANI CARLOS       PERU                           54     42K      00:00:00          +51452991241
+ 34) 37869   ROJAS RAMIREZ MARIA           PERU                           70     10K      01:21:56          +51722170430
+ 35) 57819   RODRIGUEZ CONTRERAS EMILIA    CHILE                          31     21K      02:12:51          +56290422842
+ 36) 97841   RODRIGUEZ PEREZ DANIEL        MEXICO                         43     21K      02:19:23          +521565452711
+==================================================================================================================================
+CARRERA:   107 - MARATON INTERNACIONAL DE AREQUIPA                 Fecha: 24/10/2024     Distancias: 21K 42K 
+----------------------------------------------------------------------------------------------------------------------------------
+CORREDORES
+    Codigo              Nombre                 Pais                      Edad  Distancia  Duracion    Puesto       Telefono
+----------------------------------------------------------------------------------------------------------------------------------
+  1) 42098   S ANCHEZ CASTILLO ANA         PERU                           18     42K      03:15:45          +51031051834
+  2) 30969   GARCIA GARCIA ANA             PERU                           61     21K      02:23:51          +51575844198
+  3) 65333   LOPEZ GONZALEZ LUCAS          ESPANA                         56     42K      06:00:15          +34330833016
+  4) 10851   HUAMAN RAMIREZ ROSA           PERU                           64     21K      03:01:40          +51729806990
+  5) 44438   FERNANDEZ MARTINEZ MARTINA    ESPANA                         75     42K      04:43:55          +34143842498
+  6) 93227   LOPEZ PEREZ LAUTARO           ARGENTINA                      49     21K      02:08:50          +546438156149
+  7) 99353   S ANCHEZ SANCHEZ JOSE         PERU                           40     42K      03:13:45          +51310690331
+  8) 80284   GOMEZ GOMEZ SOFIA             ESPANA                         46     21K      02:07:43          +34065940139
+  9) 66155   S ANCHEZ CASTILLO ROSA        PERU                           57     21K      02:49:52          +51784473647
+ 10) 70589   RODRIGUEZ FLORES WILDER       PERU                           58     21K      02:47:37          +51835523124
+ 11) 81426   DIAZ MUNOZ BENJAMIN           CHILE                          33     42K      04:39:10          +56176936763
+ 12) 65392   FLORES MAMANI JUAN            PERU                           65     21K      02:13:19          +51531003309
+ 13) 39871   HUAMAN MAMANI CARLOS          PERU                           33     42K      03:55:24          +51594406409
+ 14) 22676   RAMIREZ TORRES DIANA          COLOMBIA                       24     42K      03:17:13          +573524082400
+ 15) 95181   MAMANI SANCHEZ WILDER         PERU                           47     21K      02:08:48          +51148951343
+ 16) 28131   SEPULVEDA DIAZ JOAQUIN        CHILE                          64     21K      02:54:10          +56650609835
+ 17) 76237   MAMANI RAMIREZ LUIS           PERU                           70     21K      02:21:06          +51036541458
+ 18) 23238   HUAMAN QUISPE LUIS            PERU                           52     42K      05:34:05          +51549651370
+ 19) 91070   TORRES TORRES DANIELLA        COLOMBIA                       73     21K      03:07:19          +578755886753
+ 20) 80010   HUAMAN RODRIGUEZ MARIA        PERU                           42     21K      01:50:24          +51388516060
+ 21) 93886   GARCIA FLORES CARLOS          PERU                           57     21K      02:46:02          +51679807935
+ 22) 16006   RODRIGUEZ RODRIGUEZ MARIA     PERU                           23     42K      03:41:49          +51693792374
+ 23) 89131   TORRES TORRES NICOLAS         COLOMBIA                       32     21K      01:48:26          +577749649909
+ 24) 38657   RODRIGUEZ HUAMAN MARIA        PERU                           20     21K      02:20:21          +51053315869
+ 25) 40495   GOMEZ GARCIA ALEJANDRO        COLOMBIA                       74     21K      02:52:36          +572563421607
+ 26) 83000   ROMERO GOMEZ DIEGO            ARGENTINA                      46     21K      02:36:04          +545182037788
+ 27) 64987   QUISPE FLORES ROSA            PERU                           32     21K      02:31:55          +51870831727
+ 28) 52504   RAMIREZ RODRIGUEZ WILDER      PERU                           22     42K      04:05:57          +51685054235
+ 29) 54597   RODRIGUEZ MAMANI CARLOS       PERU                           54     42K      03:38:26          +51452991241
+ 30) 68878   RAMIREZ SANCHEZ LINA          COLOMBIA                       35     21K      01:42:02          +574345581223
+ 31) 74686   GONZALEZ FERNANDEZ ALBA       ESPANA                         50     42K      05:24:28          +34000257872
+ 32) 28726   FLORES CASTILLO MARIA         PERU                           51     21K      01:54:14          +51543102786
+ 33) 40512   GARCIA RODRIGUEZ LUIS         PERU                           70     42K      05:27:08          +51451712368
+ 34) 30033   RODRIGUEZ HUAMAN ANA          PERU                           44     42K      03:27:53          +51970283857
+ 35) 84341   FERNANDEZ ALVAREZ LAUTARO     ARGENTINA                      28     42K      04:07:48          +541851888880
+ 36) 57447   RODRIGUEZ RAMIREZ ELENA       PERU                           64     21K      03:13:38          +51278774701
+ 37) 11504   GARCIA QUISPE ROSA            PERU                           34     42K      04:13:27          +51391065180
+ 38) 38746   GOMEZ PEREZ DANIEL            ESPANA                         31     42K      04:29:42          +34004797480
+ 39) 37653   CASTILLO MAMANI CARLOS        PERU                           25     42K      03:30:25          +51808932460
+ 40) 40021   RODRIGUEZ RODRIGUEZ MARIA     PERU                           70     42K      06:22:34          +51927065379
+ 41) 59823   ROMERO DIAZ MARTINA           ARGENTINA                      32     21K      02:36:39          +547461200471
+==================================================================================================================================
+CARRERA:   105 - CARRERA DE LAS ENERGIAS SURCO                     Fecha: 18/05/2025     Distancias: 5K 10K 
+----------------------------------------------------------------------------------------------------------------------------------
+CORREDORES
+    Codigo              Nombre                 Pais                      Edad  Distancia  Duracion    Puesto       Telefono
+----------------------------------------------------------------------------------------------------------------------------------
+  1) 20328   FLORES HUAMAN WILDER          PERU                           70     5K       00:50:13          +51876038597
+  2) 24371   TORRES SANCHEZ ALEJANDRO      COLOMBIA                       50     10K      01:09:07          +579623091307
+  3) 70142   PEREZ GONZALEZ VALENTINA      ARGENTINA                      22     5K       00:31:22          +545569092755
+  4) 18675   RODRIGUEZ GONZALEZ MATEO      ARGENTINA                      31     5K       00:34:57          +549861434103
+  5) 74686   GONZALEZ FERNANDEZ ALBA       ESPANA                         50     5K       00:39:52          +34000257872
+  6) 38893   ROMERO ALVAREZ LUCAS          ARGENTINA                      66     10K      01:36:23          +548687277434
+  7) 28301   SANCHEZ GARCIA SANTIAGO       MEXICO                         60     5K       00:35:52          +521884422583
+  8) 80644   ROJAS CASTILLO MARIA          PERU                           67     5K       00:43:01          +51801824225
+  9) 37653   CASTILLO MAMANI CARLOS        PERU                           25     5K       00:32:11          +51808932460
+ 10) 65302   CASTILLO CASTILLO CARLOS      PERU                           22     10K      00:48:37          +51842513542
+ 11) 19116   JOHNSON GARCIA MICHAEL        ESTADOS UNIDOS                 62     5K       00:29:03          +10504556238
+ 12) 85674   FLORES MAMANI CARLOS          PERU                           51     10K      00:52:10          +51262174596
+ 13) 89840   MAMANI RAMIREZ MARIA          PERU                           41     5K       00:27:16          +51599102290
+ 14) 23434   S ANCHEZ FLORES JOSE          PERU                           69     10K      01:20:06          +51080132677
+ 15) 44718   RODRIGUEZ LOPEZ MATEO         ESPANA                         63     10K      01:28:59          +34947312172
+ 16) 20458   MAMANI QUISPE ELENA           PERU                           40     5K       00:30:40          +51145623285
+ 17) 57052   RODRIGUEZ MAMANI CARLOS       PERU                           73     10K      01:14:28          +51477752047
+ 18) 99593   HUAMAN QUISPE LUIS            PERU                           56     10K      01:16:54          +51198327315
+ 19) 66155   S ANCHEZ CASTILLO ROSA        PERU                           57     5K       00:27:18          +51784473647
+ 20) 58520   SANCHEZ SANCHEZ SANTIAGO      COLOMBIA                       50     10K      00:59:54          +577839084700
+ 21) 65333   LOPEZ GONZALEZ LUCAS          ESPANA                         56     5K       00:44:02          +34330833016
+ 22) 61856   CASTILLO RODRIGUEZ WILDER     PERU                           36     5K       00:00:00          +51154479627
+ 23) 22676   RAMIREZ TORRES DIANA          COLOMBIA                       24     10K      01:14:49          +573524082400
+ 24) 94259   QUISPE RAMIREZ ELENA          PERU                           45     5K       00:28:30          +51016582029
+ 25) 13905   GARCIA CASTILLO ANA           PERU                           63     10K      01:11:44          +51487401640
+ 26) 54597   RODRIGUEZ MAMANI CARLOS       PERU                           54     5K       00:30:30          +51452991241
+ 27) 88907   ROJAS RAMIREZ JUAN            PERU                           25     5K       00:35:56          +51940196556
+ 28) 30379   HUAMAN RAMIREZ CARLOS         PERU                           50     5K       00:38:37          +51067165726
+ 29) 46434   ROJAS RODRIGUEZ ROSA          PERU                           47     5K       00:24:48          +51869261796
+ 30) 57819   RODRIGUEZ CONTRERAS EMILIA    CHILE                          31     5K       00:25:18          +56290422842
+ 31) 42087   FLORES RAMIREZ ELENA          PERU                           45     5K       00:28:40          +51641605297
+ 32) 91070   TORRES TORRES DANIELLA        COLOMBIA                       73     10K      01:33:00          +578755886753
+ 33) 70217   RODRIGUEZ GARCIA MARIA        PERU                           22     10K      00:53:57          +51499471746
+ 34) 59797   MAMANI GARCIA LUIS            PERU                           34     5K       00:34:33          +51351823374
+ 35) 25014   RAMIREZ FLORES MARIA          PERU                           52     10K      00:00:00          +51230047868
+ 36) 99192   HUAMAN RAMIREZ MARIA          PERU                           36     10K      01:14:53          +51157473384
+ 37) 98696   HUAMAN QUISPE MARIA           PERU                           42     10K      00:53:06          +51474687234
+ 38) 69429   LOPEZ GARCIA ALEJANDRO        ESPANA                         31     10K      01:02:12          +34351585064
+ 39) 16175   QUISPE RAMIREZ JORGE          PERU                           61     5K       00:43:01          +51940974993
+==================================================================================================================================
+CARRERA:   106 - SANTIAGO DE SURCO CORRE 5K                        Fecha: 12/01/2026     Distancias: 5K 
+----------------------------------------------------------------------------------------------------------------------------------
+CORREDORES
+    Codigo              Nombre                 Pais                      Edad  Distancia  Duracion    Puesto       Telefono
+----------------------------------------------------------------------------------------------------------------------------------
+  1) 44718   RODRIGUEZ LOPEZ MATEO         ESPANA                         63     5K       00:40:03          +34947312172
+  2) 51347   RODRIGUEZ SANCHEZ ELENA       PERU                           26     5K       00:26:47          +51758181412
+  3) 96673   QUISPE MAMANI LUIS            PERU                           61     5K       00:35:17          +51175946474
+  4) 37460   RAMIREZ HUAMAN ELENA          PERU                           51     5K       00:28:47          +51896118367
+  5) 39871   HUAMAN MAMANI CARLOS          PERU                           33     5K       00:28:07          +51594406409
+  6) 19358   GARCIA RAMIREZ JORGE          PERU                           18     5K       00:23:08          +51296120183
+  7) 89131   TORRES TORRES NICOLAS         COLOMBIA                       32     5K       00:35:03          +577749649909
+  8) 84341   FERNANDEZ ALVAREZ LAUTARO     ARGENTINA                      28     5K       00:36:43          +541851888880
+  9) 40512   GARCIA RODRIGUEZ LUIS         PERU                           70     5K       00:49:11          +51451712368
+ 10) 28131   SEPULVEDA DIAZ JOAQUIN        CHILE                          64     5K       00:46:03          +56650609835
+ 11) 44993   ROJAS SEPULVEDA VICENTE       CHILE                          64     5K       00:34:44          +56280988516
+ 12) 93320   FLORES MAMANI CARLOS          PERU                           60     5K       00:43:42          +51900532931
+ 13) 18675   RODRIGUEZ GONZALEZ MATEO      ARGENTINA                      31     5K       00:36:09          +549861434103
+ 14) 94939   MARTINEZ ROJAS JOAQUIN        CHILE                          54     5K       00:29:02          +56689980940
+ 15) 38785   DIAZ DIAZ MATEO               ARGENTINA                      42     5K       00:28:32          +545905151864
+ 16) 56566   DAVIS DAVIS ROBERT            ESTADOS UNIDOS                 48     5K       00:26:12          +11159212499
+ 17) 60019   GOMEZ GONZALEZ LUCAS          ARGENTINA                      68     5K       00:00:00          +543296685161
+ 18) 46048   RODRIGUEZ BROWN DAVID         ESTADOS UNIDOS                 42     5K       00:22:33          +15787133150
+ 19) 81426   DIAZ MUNOZ BENJAMIN           CHILE                          33     5K       00:28:03          +56176936763
+ 20) 76237   MAMANI RAMIREZ LUIS           PERU                           70     5K       00:40:42          +51036541458
+ 21) 13905   GARCIA CASTILLO ANA           PERU                           63     5K       00:41:18          +51487401640
+ 22) 30379   HUAMAN RAMIREZ CARLOS         PERU                           50     5K       00:38:27          +51067165726
+ 23) 38221   ROJAS GARCIA ELENA            PERU                           69     5K       00:40:43          +51776945314
+ 24) 54118   LOPEZ SANCHEZ REBECA          MEXICO                         57     5K       00:35:12          +525075273545
+ 25) 14207   MAMANI SANCHEZ WILDER         PERU                           33     5K       00:37:27          +51735977468
+ 26) 38657   RODRIGUEZ HUAMAN MARIA        PERU                           20     5K       00:00:00          +51053315869
+ 27) 99593   HUAMAN QUISPE LUIS            PERU                           56     5K       00:41:28          +51198327315
+ 28) 95909   RODRIGUEZ GONZALEZ DIANA      COLOMBIA                       50     5K       00:35:17          +578740345054
+ 29) 38746   GOMEZ PEREZ DANIEL            ESPANA                         31     5K       00:26:58          +34004797480
+ 30) 57819   RODRIGUEZ CONTRERAS EMILIA    CHILE                          31     5K       00:29:16          +56290422842
+ 31) 47930   HERNANDEZ CRUZ DANIEL         MEXICO                         71     5K       00:36:52          +523953394210
+ 32) 57447   RODRIGUEZ RAMIREZ ELENA       PERU                           64     5K       00:28:56          +51278774701
+ 33) 86622   RODRIGUEZ CASTILLO ELENA      PERU                           27     5K       00:23:24          +51995900109
+ 34) 93886   GARCIA FLORES CARLOS          PERU                           57     5K       00:00:00          +51679807935
+ 35) 61856   CASTILLO RODRIGUEZ WILDER     PERU                           36     5K       00:23:10          +51154479627
+ 36) 31417   MARTINEZ ROJAS ISIDORA        CHILE                          72     5K       00:46:13          +56696816453
+ 37) 95181   MAMANI SANCHEZ WILDER         PERU                           47     5K       00:32:28          +51148951343
+ 38) 22676   RAMIREZ TORRES DIANA          COLOMBIA                       24     5K       00:36:44          +573524082400
+ 39) 44438   FERNANDEZ MARTINEZ MARTINA    ESPANA                         75     5K       00:46:51          +34143842498
+ 40) 35203   DIAZ ROMERO LAUTARO           ARGENTINA                      37     5K       00:31:04          +547809134316
+ 41) 38893   ROMERO ALVAREZ LUCAS          ARGENTINA                      66     5K       00:31:30          +548687277434
+ 42) 65392   FLORES MAMANI JUAN            PERU                           65     5K       00:00:00          +51531003309
+ 43) 40495   GOMEZ GARCIA ALEJANDRO        COLOMBIA                       74     5K       00:46:36          +572563421607
+ 44) 46463   CRUZ RODRIGUEZ DANIEL         MEXICO                         18     5K       00:35:49          +526688937346
+ 45) 15695   QUISPE SANCHEZ LUIS           PERU                           63     5K       00:41:39          +51713493618
+==================================================================================================================================
