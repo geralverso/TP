@@ -1,0 +1,3 @@
+CONSULTAS RECHAZADAS
+C011: la fecha de una consulta no puede ser anterior a la fecha de nacimiento de la mascota
+C013: el costo de una consulta debe ser mayor que 0

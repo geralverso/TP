@@ -1,0 +1,7 @@
+HISTORIAL CLINICO - M001 Rocky (perro, Labrador)
+Dueño: Carla Mendoza DNI: 45123678 Miraflores
+--------------------------------------------------
+04/10/2026 C001 Esguince leve       S/ 120.00    Meloxicam 15 mg x 5 dias
+03/11/2026 C006 Recuperado          S/ 50.00     -
+--------------------------------------------------
+Total gastado: S/ 170.00

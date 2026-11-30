@@ -1,0 +1,7 @@
+HISTORIAL CLINICO - M002 Misha (gato, Siames)
+Dueño: Carla Mendoza DNI: 45123678 Miraflores
+--------------------------------------------------
+12/10/2026 C003 Gastritis           S/ 95.50     Omeprazol 10 mg x 10 dias
+18/11/2026 C010 Mejoria             S/ 40.00     Omeprazol 10 mg x 5 dias
+--------------------------------------------------
+Total gastado: S/ 135.50

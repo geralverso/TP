@@ -1,0 +1,7 @@
+HISTORIAL CLINICO - M004 Toby (perro, Beagle)
+Dueño: Lucia Torres DNI: 47561234 San Borja
+--------------------------------------------------
+08/10/2026 C002 Sano                S/ 60.00     -
+15/11/2026 C009 Otitis              S/ 85.00     Gotas oticas 1 mg x 6 dias
+--------------------------------------------------
+Total gastado: S/ 145.00

@@ -1,0 +1,7 @@
+HISTORIAL CLINICO - M005 Luna (gato, Persa)
+Dueño: Pedro Huaman DNI: 42345987 Miraflores
+--------------------------------------------------
+20/10/2026 C004 Dermatitis alergica S/ 140.00    Prednisona 5 mg x 14 dias
+21/11/2026 C013 Mejoria             S/ -20.00    Prednisona 5 mg x 7 dias
+--------------------------------------------------
+Total gastado: S/ 120.00
